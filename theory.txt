@@ -1,0 +1,71 @@
+1 What are React components? Explain functional vs class components.
+components are small, reusable parts of a User Interface.
+components can be used as render() or they can be functional.
+
+--------------------------------------------------------------------
+2 What is the difference between state and props?
+data can be changed  inside the class components with setstate and usestate.
+props - data cannot be changed when sent from parent to child component.
+--------------------------------------------------------------------
+3 Explain the concept of Virtual DOM and how React uses it.
+virtual DOM is copy of the real DOM in react.
+react compares old changes vs new changes . at the end react will update changes in real DOM, it affects app faster performance
+--------------------------------------------------------------------
+4 What are React Hooks? Name a few commonly used ones and their use cases.
+hooks are those function who let functional components use react features.
+common hooks are:
+useState:- it used to store and update values
+useEffect:- it used to handle API calls
+UseRef:- to access DOM elements or keeps rendering the values.
+--------------------------------------------------------------------
+5 What is the difference between useEffect and useLayoutEffect?
+
+useEffect:- this is react hook 
+            use effect runs after component renders
+            it is used to handle API calls
+useLayoutEffect:- this is also react hook
+                  useLayoutEffect runs before the browser paint the user Interface.
+--------------------------------------------------------------------
+6 What is the purpose of useMemo and useCallback hooks?
+
+usememo and useCallback are react hooks used for performance optimization.
+
+usememo:- this hook used to store result of expensive calculation thats why it  only re-runs when it dependencies 
+            changed.
+useCallback:- this hook is used to store function so the same function is reuse instead of being recreated on every render.
+--------------------------------------------------------------------
+7 How does React handle reconciliation and diffing?
+
+reconciliation is the process in that react uses to update the real dom efficiently.
+
+first react create the virtual DOM.
+when the stat or props changes, react build a new virtual DOM.
+then it compares old vs new 
+react then find only changed part instead of re rendering whole DOM.
+at the last it update changes in real dom which make app faster.
+--------------------------------------------------------------------
+8 What are controlled vs uncontrolled components in React?
+
+this component are used to handle form inputs in react.
+
+controlled:- it uses value and onchange props.
+                this is easy to test, work good
+
+uncontrolled:- the DOM manages input 
+                react reads value through UseRef
+                this component less flexible, hard to manage complex forms
+--------------------------------------------------------------------
+9 How do you implement routing in a React application?
+
+first uses react router dom library
+<BrowseRrouter> wraps the app to provide routing context
+<Routes> contains< Route> elements that map the paths to components.
+
+--------------------------------------------------------------------
+10 What are React’s best practices for performance optimization?
+
+this technique is all about to make react app faster.
+reactmemo:- prevents unnecesary re-rendering of components
+useMemo:- caches expensive calculation
+useCallback:- avoid re-creation on each render.
+drifting process
